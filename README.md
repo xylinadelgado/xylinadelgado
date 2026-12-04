@@ -3,7 +3,7 @@
 
 
 # 💫 About Me:
-🏫 Computer Science Student at Phoenix College<br><br>👾Currently focusing on my software development internship<br><br>🪷Currently Learning C#
+🏫 Computer Science Student at ASU<br><br>👾Currently focusing on my software development internship<br><br>🪷Currently Learning C#
 
 
 ## 🌐 Socials:
